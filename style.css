@@ -1,0 +1,274 @@
+body {
+    background-color: White;
+}
+
+img {
+    max-width: 50%;
+    height: auto;
+}
+
+h3 {
+   font-family: Esteban; 
+   font-size: 50px;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    background-color: White;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    z-index: 1000;
+    padding: 10px 0;
+}
+
+#image {
+    height: 600px;
+    margin: 20px;
+    width: 100px;
+}
+
+.image {
+    text-align: center;
+}
+
+.page_title {
+    text-align: center;
+    font-family: Arial;
+    font-size: 75px;
+}
+
+.page_title_2 {
+    text-align: center;
+    font-family: Arial;
+    font-size: 75px;
+    color: #8a50d8;
+}
+
+.title {
+    text-align: center;
+    margin: 0;
+}
+.container {
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    gap: 20px
+    padding: 20px 32px;
+    font-size: 12px;
+}
+
+#font_2 {
+    font-family: Arial;
+    font-size: 36px;
+    text-align: center;
+}
+
+#font_2-1 {
+    font-family: Arial;
+    font-size: 36px;
+    text-align: center;
+    color: white;
+}
+
+#font_2-2 {
+    font-family: Arial;
+    font-size: 36px;
+    text-align: center;
+    color: #F5A3E0;
+}
+
+#info_font {
+    font-family: Outfit; 
+    font-size: 25px;
+    text-align: Right;
+    padding: 15px 30px;
+    line-height: 2;
+}
+
+#info_font_2 {
+    font-family: Outfit; 
+    font-size: 25px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+}
+
+#info_font_2-1 {
+    font-family: Outfit; 
+    font-size: 50px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+}
+
+#info_font_2-2 {
+    font-family: Outfit; 
+    font-size: 50px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+    color: #8a50d8;
+}
+
+#info_font_2-3 {
+    font-family: Outfit; 
+    font-size: 50px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+    color: white;
+}
+
+#info_font_3 {
+    font-family: Outfit; 
+    font-size: 35px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+}
+
+#info_font_3-1 {
+    font-family: Outfit; 
+    font-size: 35px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+    color: #F5A3E0;
+}
+
+#info_font_3-2 {
+    font-family: Outfit; 
+    font-size: 35px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+    color: #FD71AF;
+}
+
+#info_font_3-3 {
+    font-family: Outfit; 
+    font-size: 35px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+    color: #A78BFA;
+}
+
+#font_4 {
+    font-family: Outfit; 
+    font-size: 35px;
+    text-align: center;
+    padding: 15px 30px;
+    line-height: 2;
+}
+
+.text-block{
+  flex: 1;
+  background-color: Black;
+  color: white;
+  width: 48%;
+  height: 500px
+  text-align: center;
+  margin: 20px;
+}
+
+.text-block{
+    font-size: 28px;
+}
+
+
+#myBtn {
+  display: none; /* Hidden by default */
+  position: fixed; /* Fixed/sticky position */
+  bottom: 20px; /* Place the button at the bottom of the page */
+  left: 30px; /* Place the button 30px from the right */
+  z-index: 99; /* Make sure it does not overlap */
+  border: 2px solid white; /* Remove borders */
+  outline: white; /* Remove outline */
+  background-color: black; /* Set a background color */
+  cursor: pointer; /* Add a mouse pointer on hover */
+  padding: 15px; /* Some padding */
+  border-radius: 1000px; /* Rounded corners */
+  font-size: 40px; 
+}
+
+#myBtn:hover {
+  background-color: grey; 
+}
+
+button {
+    color: white;
+}
+
+.row {
+    display: flex;
+}
+
+.column {
+    flex: 50%;
+    padding: 10px;
+    text-align: center;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 10px;
+  overflow: hidden;
+  background-color: Black;
+  width: 100%;
+  font-family: Outfit;
+  font-size: 30px;
+}
+
+li {
+  float: center;
+}
+
+li a {
+  display: block;
+  color: SeaShell;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: dimgrey;
+  text-decoration: Underline;
+  padding:14px;
+  color: SeaShell;
+}
+
+#pageon {
+    background-color: DimGrey;
+    color: SeaShell;
+}
+
+.GENAI {
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+    padding: 20px 32px;
+    box-sizing: border-box;
+}
+
+#bottom {
+    display: flex;
+    gap: 20px
+    background-color: black;
+}
+
+#top_color_1 {
+    width: 97%;
+    box-sizing: border-box;
+    color: #D97757;
+}
+
+#color2 {
+    color: #74AA9C;
+}
+
+#color3 {
+    color: #4D6BFE;
+}
